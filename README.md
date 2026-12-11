@@ -1,27 +1,43 @@
-Hey, I'm Ammaar 👋
+# Hey, I'm Ammaar 👋
 
-🇱🇰 CS student | React dev | Building & breaking things to learn 😝
+🇱🇰 Computer Science Undergraduate | Aspiring Backend & Cloud Engineer
 
-Second-year Computer Science student in Colombo, self-teaching full-stack web development alongside my degree. I learn by shipping projects, not just watching tutorials.
+I'm a second-year Computer Science undergraduate at APIIT Sri Lanka, focused on developing strong foundations in backend engineering, software development and cloud computing.
 
-🛠️ What I'm working with
+I'm currently working with JavaScript and exploring the Node.js ecosystem while strengthening my understanding of databases, APIs, system design and cloud technologies.
 
-React JavaScript HTML5 CSS3 React Router REST APIs Git
+### 🛠️ Tech Stack & Currently Learning
 
+**Languages**
+- JavaScript
+- TypeScript (Learning)
+- SQL
 
-🚀 Projects
+**Backend Development**
+- Node.js
+- Express.js
+- REST APIs
+- PostgreSQL
+- Redis (Learning)
 
-Monarch Academy - Landing page for a tutoring business. Responsive design, smooth scroll, mobile nav.
+**Tools & Infrastructure**
+- Git & GitHub
+- Docker (Learning)
+- Cloud Computing (Learning)
 
-Serendib Table - Restaurant landing page. CSS Grid layout, mobile-first.
+### 🎯 Current Focus
 
-To-Do App - React app with add/delete/clear-all functionality.
+- Building backend applications and REST APIs.
+- Strengthening database design and SQL skills.
+- Learning cloud infrastructure and deployment.
+- Improving problem-solving and data structures & algorithms.
+- Developing practical projects and preparing for software engineering internships.
 
-Sports App (in progress) - Multi-page React app: quiz, live score tracker, player card generator.
+### 🚀 Goals
 
+Become a skilled software engineer with strong backend and cloud engineering capabilities through consistent learning, practical development and real-world experience.
 
-📈 Currently
+### 📫 Connect With Me
 
-Deepening React (hooks, routing, API integration)
-Picking up Data Structures & Algorithms
-Building toward internship-ready portfolio
+- LinkedIn: https://www.linkedin.com/in/ammaar-nawaz-195565349/
+- GitHub: https://github.com/ammaar10
